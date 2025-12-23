@@ -1,0 +1,363 @@
+.backgroundVol{
+    width: 100%;
+    height: 93vh;
+   margin-top:60px;
+    background-image:  url("../imgg/Untitled67.png");
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    margin-bottom: -16px;
+}
+.volhead{
+    color: #1b4b78;
+    position: absolute;
+    display: flex;
+    font-size: 50px;
+    top: 115px;
+    left: 210px;
+
+}
+.paraVolunteer{
+    position: relative;
+    width: 500px;
+    border-radius: 12px;
+    background-color: #adabe4;
+    padding: 20px;
+    padding-top: 40px;
+    height: auto;
+    margin-top: 230px;
+   left: 100px;
+    color: #2c4722;
+
+}
+.button {
+    display: block;
+    text-align: center;
+    padding-right: 50px;
+    background-color: #A46D82;
+    padding-left: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    color: whitesmoke;
+    margin-right: 15px;
+    margin-left: 15px;
+    margin-bottom: 50px;
+}
+.button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgb(4, 0, 0);
+}
+.iconn{
+    width:200px;
+    float: right;
+}
+.requ{
+    width: 900px;
+    top: 900px;
+    margin-left: 260px;
+    height:auto;
+    background-color: rgba(173, 144, 181, 0.87);
+    position: absolute;
+    margin-bottom:300px;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+.backWHy h1 {
+    margin: 0;
+    padding-bottom: 20px;
+    font-size: 36px;
+    color: #050505;
+    margin-left: 50px;
+}
+
+.backWHy ul {
+
+    margin: 0;
+    line-height: 1.3;
+    color: #050505;
+    margin-left: 50px;
+    font-family:"Century Schoolbook";
+}
+.text-content{
+    margin-top: 20px;
+}
+
+.HowToHelp{
+    margin-top: 1300px;
+    display: inline-block;
+
+}
+.h1Help{
+    color: black;
+  margin-left: 480px;
+    margin-top: 120px;
+    margin-bottom: 50px;
+}
+.howHelp {
+    margin-top: 60px;
+    display: inline-block;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px solid #000;
+    padding: 10px;
+    border-radius: 5px;
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    margin-left: 130px;
+    margin-bottom: 80px;
+    background-color: rgb(255, 255, 255);
+}
+.icon{
+    height:50px ;
+    width:50px;
+    margin-top: 30px;
+}
+.volunt{
+    text-align: center;
+}
+
+.slider-frame{
+    overflow: hidden;
+    height: 500px;
+    width: 1200px;
+   margin-left: 160px;
+    margin-top: 20px;
+    margin-bottom: 70px;
+}
+
+@-webkit-keyframes slide-animation {
+    0%{left: 0px;}
+    10%{left: 0px;}
+    20%{left: 1200px;}
+    30%{left: 1200px;}
+    40%{left: 2400px;}
+    50%{left: 2400px;}
+    60%{left: 1200px;}
+    70%{left: 1200px;}
+    80%{left: 0px;}
+    90%{left: 0px;}
+    100%{left: 0px;}
+
+}
+.slide-img{
+    width: 3600px;
+    height: 500px;
+    margin: 0 0 0 -2400px;
+    position: relative;
+    -webkit-animation-name: slide-animation;
+    -webkit-animation-duration: 20s;
+    -webkit-animation-iteration-count: infinite;
+    -webkit-animation-direction: alternate;
+    -moz-animation-play-state: running;
+}
+.img-cont{
+    height: 500px;
+    width: 1200px;
+    position: relative;
+    float: left;
+}
+
+.form11{
+    margin-bottom: 70px;
+    margin-left:420px;
+    border-width: 2px ;
+    border-style:ridge;
+    border-color: #1b4b78;
+    padding: 10px;
+    width: 700px;
+    height: auto;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+    margin-top:200px ;
+}
+.form-img{
+   margin-left: 85px;
+    width: 500px;
+    height: 300px;
+    border-bottom-style: ridge;
+    border-bottom-width: 1px;
+    border-bottom-color: #A46D82;
+
+}
+.forminput{
+    width: 650px;
+    display:flex;
+    flex-direction: column;
+    justify-content: left;
+    text-align: left;
+    height: 30px;
+    margin-left:  20px;
+    margin-right: 20px;
+}
+.form2{
+    margin-top: 55px;
+    display:flex;
+    flex-direction: column;
+    justify-content: left;
+    text-align: left;
+    margin-left: 20px;
+    color: #A46D82;
+    margin-bottom: 5px;
+    font-family:Gadugi;
+    font-size: 17px;
+
+}
+.formpay{
+    position: relative;
+    display:inline;
+    margin-top: 20px;
+    margin-left: 70px;
+    width: 70px;
+    height:60px;
+}
+.formiRadio{
+    width: 15px;
+    margin-top: 10px;
+    font-family:Gadugi;
+    font-size: 17px;
+    height: 15px;
+    color: #A46D82;
+}
+.firstnamelap{
+    margin-left: 45px;
+    font-size: 14px;
+    color: #A46D82;
+    margin-top: 20px;
+}
+.nameinput{
+    margin-top: 20px;
+    width: 200px;
+    height: 20px;
+
+
+}
+#hf{
+    margin-left: 15px;
+}
+.resett{
+    position: relative;
+    align-items: center;
+    justify-content:space-between;
+    padding-right: 60px;
+    background-color: #A46D82;
+    padding-left: 60px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 50px;
+    color: whitesmoke;
+    margin-left: 130px;
+    margin-bottom: 50px;
+
+}
+
+/* Container for testimonials */
+.testimonials {
+    background-color: #f9f9f9;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 800px;
+    text-align: center;
+    margin: auto;
+    margin-bottom:150px;
+    margin-top: 150px;
+}
+
+.section-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #A46D82;
+}
+
+.testimonial {
+    background-color: #fff;
+    border-left: 5px solid #007bff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+
+}
+
+.testimonial-text {
+    font-style: italic;
+    color: #A46D82;
+    margin-bottom: 10px;
+}
+
+.testimonial-footer {
+    font-weight: bold;
+    color: #A46D82;
+}
+
+.source-title {
+    font-style: normal;
+    color: #A46D82;
+}
+.login-button1 {
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    padding: 8px 0px;
+    top: -6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+    width: 100px;
+    right: 20px;
+    position: relative;
+    text-align: center;
+
+}
+.login-button1 {
+    width: 100px;
+    text-align: center;
+}
+.dropdown-menu1 {
+    position: static;
+    margin: 0;
+    background-color: rgba(187, 156, 198, 0.87);
+}
+.dropdown-menu1 ul li:hover::after {
+    content: none;
+}
+.dropdown-menu1 ul li:hover {
+    background-color: rgba(255, 255, 255, .2);
+}
+.dropdown-menu1 {
+    position: absolute;
+    margin: 8px;
+    top: 50px;
+    left: -10px;
+    background-color: rgba(187, 156, 198, 0.87);
+    display: none;
+    min-width: 150px;
+}
+
+.container ul li:hover .dropdown-menu1 {
+    display: block;
+}
+
+.dropdown-menu1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu1 ul li {
+    padding: 10px;
+}

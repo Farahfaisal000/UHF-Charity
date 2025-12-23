@@ -1,0 +1,507 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    margin: auto;
+    padding: -20px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(187, 156, 198, 0.87);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    font-family: "Cascadia Mono";
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    margin: 0;
+    top: 10px;
+    position: relative;
+    right: -10px;
+}
+
+.container ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container ul li {
+    list-style: none;
+    display: inline-block;
+    position: relative;
+    padding: 15px;
+    top: 5px;
+    margin-right: 15px;
+}
+
+.container ul li a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.container ul > li::after {
+    content: '';
+    height: 3px;
+    width: 0;
+    background: white;
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    transition: width 0.5s;
+}
+
+.container ul > li:not(.login-item):hover::after {
+    width: 100%;
+}
+
+.dropdown-menu ul li::after,
+.dropdown-menu ul li:hover::after {
+    content: none;
+}
+
+.dropdown-menu ul li:hover {
+    background-color: rgba(255, 255, 255, .2);
+}
+
+.dropdown-menu {
+    position: absolute;
+    margin: 8px;
+    top: 50px;
+    left: -10px;
+    background-color:rgba(187, 156, 198, 0.87);
+    display: none;
+    min-width: 150px;
+}
+
+.container ul li:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu ul li {
+    padding: 10px;
+}
+
+.dropdown-menu ul li a {
+    color: white;
+    font-family: "Cascadia Mono";
+    font-size: 12px;
+}
+
+.login-button {
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    padding: 8px 16px;
+    top: -6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+    width: 100px;
+    right: 20px;
+    position: relative;
+}
+
+/* Styles for the hamburger menu button */
+.hamburger {
+    display: none;
+    font-size: 30px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .container ul {
+        display: none; /* Hide the menu initially */
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .container ul li {
+        display: block;
+        padding: 10px 0;
+        margin: 5px 0;
+        width: 100%;
+        text-align: left;
+    }
+
+    .login-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .dropdown-menu {
+        position: static;
+        margin: 0;
+        background-color: rgba(187, 156, 198, 0.87);
+    }
+
+    .dropdown-menu ul {
+        display: none;
+    }
+
+    .container ul li:hover .dropdown-menu ul {
+        display: block;
+    }
+
+    .hamburger {
+        display: block; /* Show the hamburger menu button */
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .container ul li a {
+        font-size: 12px;
+    }
+
+    .login-button {
+        padding: 6px 12px;
+    }
+}
+
+.login-button1 {
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    padding: 8px 0px;
+    top: -6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+    width: 100px;
+    right: 20px;
+    position: relative;
+    text-align: center;
+
+}
+.login-button1 {
+    width: 100px;
+    text-align: center;
+}
+.dropdown-menu1 {
+    position: static;
+    margin: 0;
+    background-color: rgba(187, 156, 198, 0.87);
+}
+.dropdown-menu1 ul li:hover::after {
+    content: none;
+}
+.dropdown-menu1 ul li:hover {
+    background-color: rgba(255, 255, 255, .2);
+}
+.dropdown-menu1 {
+    position: absolute;
+    margin: 8px;
+    top: 50px;
+    left: -10px;
+    background-color: rgba(187, 156, 198, 0.87);
+    display: none;
+    min-width: 150px;
+}
+
+.container ul li:hover .dropdown-menu1 {
+    display: block;
+}
+
+.dropdown-menu1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu1 ul li {
+    padding: 10px;
+}
+
+
+.wewe {
+    background-color: #f9f9fc;
+    padding: 2px 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+.loginForm{
+    margin: 150px auto;
+    width: 100%;
+    max-width: 420px;
+    padding: 25px 15px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .1607843137254902);
+    position: relative;
+    z-index: 1;
+    background-color: #fff;
+}
+
+.loginForm p{
+    font-size: 1.14286rem;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    color: #374252;
+}
+.loginForm .sub-heading span {
+    margin-right: 5px;
+}
+a, a:hover {
+    text-decoration: underline;
+}
+a {
+    color: #1466a9;
+    cursor: pointer;
+}
+
+.control-label, .form-group__label {
+    display: block;
+    color: #687281;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    margin-bottom: 5px;
+    line-height: 1.25;
+}
+.form-group.form-group--sign-in .form-control-wrapper {
+    position: relative;
+    border-radius: 3px;
+    overflow: hidden;
+    padding-bottom: 50px;
+
+}
+
+.form-control-wrapper {
+    position: relative;
+    border-radius: 50px;
+    padding-bottom: 50px;
+    width: 100%;
+}
+
+.form-control-wrapper input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.main-form button.btn--call-to-action {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.main-form.main-form--sign-in .btn--call-to-action {
+    margin-bottom: 20px;
+}
+.main-form button.btn--call-to-action {
+    width: 100%;
+}
+.btn--large, .btn--large.btn--disabled:focus {
+    padding: 13px 25px;
+    font-size: 16px;
+}
+.btn--call-to-action, .btn--call-to-action.btn--disabled:active, .btn--call-to-action.btn--disabled:focus, .btn--call-to-action.btn--disabled:hover, .btn--call-to-action:disabled, .btn--ch-magenta, .btn--ch-magenta.btn--disabled:active, .btn--ch-magenta.btn--disabled:focus, .btn--ch-magenta.btn--disabled:hover, .btn--ch-magenta:disabled {
+    background: #96164a;
+    border: 1px solid #75123a;
+    color: #fff;
+}
+
+.btn--call-to-action {
+    background: #96164a;
+    border: 1px solid #75123a;
+    color: #fff;
+    display: inline-block;
+    box-shadow: inset 0 1px 0 1px hsla(0, 0%, 100%, .06), 0 1px 0 0 rgba(25, 32, 43, .1);
+    border-radius: 3px;
+    padding: 13px 25px;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.25;
+    cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+}
+.btn, .btn:hover {
+    text-decoration: none;
+}
+.btn {
+    display: inline-block;
+    box-shadow: inset 0 1px 0 1px hsla(0, 0%, 100%, .06), 0 1px 0 0 rgba(25, 32, 43, .1);
+    border-radius: 3px;
+    padding: 11px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.25;
+    cursor: pointer;
+}
+
+.main-form .separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #687281;
+    margin-bottom: 15px;
+}
+*, :after, :before {
+    box-sizing: border-box;
+}
+* {
+    box-sizing: border-box;
+    font-family: Lato, Arial, sans-serif;
+}
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+body, html, p {
+    font-size: 14px;
+}
+body, html {
+    background-color: transparent;
+    font-family: Lato, Arial, sans-serif;
+    margin: 0;
+    line-height: 1.75;
+}
+
+*, :after, :before {
+    box-sizing: border-box;
+}
+
+.buttons-container button {
+    margin-bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+.btn, .btn:hover {
+    text-decoration: none;
+}
+.btn {
+    display: inline-block;
+    box-shadow: inset 0 1px 0 1px hsla(0, 0%, 100%, .06), 0 1px 0 0 rgba(25, 32, 43, .1);
+    border-radius: 3px;
+    padding: 11px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.25;
+    cursor: pointer;
+}
+*, :after, :before {
+    box-sizing: border-box;
+}
+* {
+    box-sizing: border-box;
+    font-family: Lato, Arial, sans-serif;
+}
+
+
+.footer-container .footer-double-waves--mobile {
+    position: relative;
+    bottom: -8px;
+}
+.forgot-password-link{
+    float: right;
+}
+
+.rightt{
+    width: 100%;
+    max-width: 400px;
+    margin-top: 150px;
+    margin-right: 200px;
+}
+
+li{
+    padding-bottom: 20px;
+}
+
+.footer-container {
+    position: absolute;
+    bottom: -320px;
+    z-index: 0;
+    width: 100%;
+    overflow: hidden;
+}
+.separator-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.separator-line {
+    flex: 1;
+    height: 1px;
+    background-color: #ccc;
+}
+
+.separator-text {
+    margin: 0 10px;
+    color: #687281;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.input-container {
+    position: relative;
+    width: 100%;
+}
+
+.input-container input {
+    width: 100%;
+    padding-right: 40px; /* Add padding to make room for the icon */
+}
+
+.input-container .input-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    cursor: pointer; /* Make the icon appear clickable */
+}

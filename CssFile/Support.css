@@ -1,0 +1,179 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgba(222, 193, 232, 0.87);
+    margin: 0;
+    padding: 0;
+}
+
+.support-page {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(203, 182, 211, 0.87);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.support-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.support-header h1 {
+    color: #333;
+}
+
+.contact-info, .live-chat, .support-form, .faq, .knowledge-base, .social-media, .feedback {
+    margin-bottom: 20px;
+}
+
+.contact-info h2, .live-chat h2, .support-form h2, .faq h2, .knowledge-base h2, .social-media h2, .feedback h2 {
+    color: #555;
+}
+
+.contact-info p, .faq ul, .knowledge-base ul, .social-media a, .feedback p {
+    color: #777;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+.support-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.support-form input, .support-form textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.support-form button {
+    padding: 10px;
+    background-color: #8c2e2e;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.support-form button:hover {
+    background-color: #0056b3;
+}
+
+.faq ul, .knowledge-base ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.faq ul li, .knowledge-base ul li {
+    margin-bottom: 10px;
+}
+
+.faq ul li a, .knowledge-base ul li a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.faq ul li a:hover, .knowledge-base ul li a:hover {
+    text-decoration: underline;
+}
+
+.social-media a {
+    display: inline-block;
+    text-decoration: none;
+    color: #007bff;
+    margin: 5px;
+    font-size: 18px;
+}
+
+.social-media a:hover {
+    text-decoration: underline;
+}
+
+.feedback form {
+    display: flex;
+    flex-direction: column;
+}
+
+.feedback textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-height: 100px;
+}
+
+.feedback button {
+    padding: 10px;
+    background-color: #8c2e2e;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.feedback button:hover {
+    background-color: rgba(138, 67, 161, 0.87);
+}
+.login-button1 {
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    padding: 8px 0px;
+    top: -6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+    width: 100px;
+    right: 20px;
+    position: relative;
+    text-align: center;
+
+}
+.login-button1 {
+    width: 100px;
+    text-align: center;
+}
+.dropdown-menu1 {
+    position: static;
+    margin: 0;
+    background-color: rgba(187, 156, 198, 0.87);
+}
+.dropdown-menu1 ul li:hover::after {
+    content: none;
+}
+.dropdown-menu1 ul li:hover {
+    background-color: rgba(255, 255, 255, .2);
+}
+.dropdown-menu1 {
+    position: absolute;
+    margin: 8px;
+    top: 50px;
+    left: -10px;
+    background-color: rgba(187, 156, 198, 0.87);
+    display: none;
+    min-width: 150px;
+}
+
+.container ul li:hover .dropdown-menu1 {
+    display: block;
+}
+
+.dropdown-menu1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu1 ul li {
+    padding: 10px;
+}

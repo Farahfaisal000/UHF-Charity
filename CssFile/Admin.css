@@ -1,0 +1,201 @@
+body{
+    overflow-x:hidden ;
+}
+/* Base styles for the container */
+.backgrun {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.0), rgba(0, 0, 0, 0.2)), url("../imgg/backgr.jpg");
+    width: 100%;
+    height: auto;
+    min-height: 550px;
+    margin-top: 95px;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 120px;
+}
+
+/* Heading styles */
+.donationHead {
+    font-size: 4vw; /* Responsive font size */
+    font-family: "Poetsen One";
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 20px;
+    color: #050505;
+    max-width: 80%;
+}
+
+/* Button styles */
+.buttonDonate {
+    width: 50%; /* Responsive width */
+    max-width: 200px; /* Maximum width for larger screens */
+    margin-top: 20px;
+    padding: 10px;
+    font-family: "Poetsen One";
+    font-size: 1.2em;
+    text-align: center;
+    background-color: #A46D82;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.buttonDonate:hover {
+    background-color: #050505;
+}
+
+/* Image styles */
+.donationImage {
+    width: 50%; /* Responsive width */
+    max-width: 350px; /* Maximum width for larger screens */
+    height: auto;
+    border-radius: 50%;
+    margin-top: 20px;
+    box-shadow: 5px 10px 10px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsive styles */
+@media only screen and (max-width: 1200px) {
+    .background {
+        padding: 10px;
+    }
+    .contactItem {
+        font-size: 1.1em;
+    }
+    .buttonDonate {
+        width: 60%; /* Adjust button width */
+        font-size: 1.1em;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .background {
+        margin-top: 60px; /* Adjust top margin */
+    }
+    .contactItem {
+        font-size: 1.2em;
+    }
+    .buttonDonate {
+        width: 70%; /* Further adjust button width */
+        font-size: 1em;
+    }
+    .donationImage {
+        width: 60%; /* Adjust image size */
+        margin-top: 10px; /* Less top margin */
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .background {
+        margin-top: 30px; /* Adjust top margin */
+        padding: 5px;
+    }
+    .contactItem {
+        font-size: 1.4em;
+    }
+    .buttonDonate {
+        width: 80%; /* Further adjust button width */
+        font-size: 0.9em;
+    }
+    .donationImage {
+        width: 70%; /* Adjust image size */
+        margin-top: 5px; /* Less top margin */
+    }
+}
+.contactDetails {
+    text-align: center;
+    color: #050505;
+    font-family: "Poetsen One";
+    max-width: 80%;
+    margin: 0 auto;
+    padding-top: 20px;
+    line-height: 1.5;
+}
+
+.contactItem {
+    margin: 10px 0;
+    font-size: 1.2em; /* Responsive font size */
+}
+
+.contactItem a {
+    color: #1b4b78;
+    text-decoration: none;
+}
+
+.contactItem a:hover {
+    text-decoration: underline;
+}
+.section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+    margin-top: 0;
+}
+
+.stats, .recent-activities, .management {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.ul{
+    list-style: none;
+}
+.st{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.stats div, .recent-activities div, .management div {
+    flex: 1;
+    min-width: 200px;
+    background-color: #fff;
+    margin: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-container form {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-container form input, .form-container form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-container form button {
+    background-color: #A46D82;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-container form button:hover {
+    background-color: #A46D82;
+}

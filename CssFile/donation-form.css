@@ -1,0 +1,368 @@
+body
+{
+    background-color: rgba(187, 156, 198, 0.87);
+    background-size: cover;
+ margin-left: 410px;
+}
+
+
+/* Container styles */
+.container {
+    width: 100%;
+    margin: auto;
+    padding: -20px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(187, 156, 198, 0.87);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index:100;
+    font-family: "Cascadia Mono";
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    margin: 0;
+    top: 10px;
+    position: relative;
+    right: -10px;
+}
+
+.container ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container ul li {
+    list-style: none;
+    display: inline-block;
+    position: relative;
+    padding: 15px;
+    top: 5px;
+    margin-right: 15px;
+}
+
+.container ul li a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.container ul > li::after {
+    content: '';
+    height: 3px;
+    width: 0;
+    background: white;
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    transition: width 0.5s;
+}
+
+.container ul > li:not(.login-item):hover::after {
+    width: 100%;
+}
+
+.dropdown-menu ul li::after,
+.dropdown-menu ul li:hover::after {
+    content: none;
+}
+
+.dropdown-menu ul li:hover {
+    background-color: rgba(255, 255, 255, .2);
+}
+
+.dropdown-menu {
+    position: absolute;
+    margin: 8px;
+    top: 50px;
+    left: -10px;
+    background-color: rgba(187, 156, 198, 0.87);
+    display: none;
+    min-width: 150px;
+}
+
+.container ul li:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu ul li {
+    padding: 10px;
+}
+
+.dropdown-menu ul li a {
+    color: white;
+    font-family: "Cascadia Mono";
+    font-size: 12px;
+}
+.butttonDonate{
+    background-color: #A46D82;
+    border: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 40px;
+    margin-top: 50px;
+    width: 200px;
+    border-radius: 6px;
+}
+.butttonDonate:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgb(4, 0, 0);
+}
+.login-button {
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    padding: 8px 16px;
+    top: -6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+    width: 100px;
+    right: 20px;
+    position: relative;
+}
+
+/* Styles for the hamburger menu button */
+.hamburger {
+    display: none;
+    font-size: 30px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .container ul {
+        display: none; /* Hide the menu initially */
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .container ul li {
+        display: block;
+        padding: 10px 0;
+        margin: 5px 0;
+        width: 100%;
+        text-align: left;
+    }
+
+    .login-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .dropdown-menu {
+        position: static;
+        margin: 0;
+        background-color: rgba(187, 156, 198, 0.87);
+    }
+
+    .dropdown-menu ul {
+        display: none;
+    }
+
+    .container ul li:hover .dropdown-menu ul {
+        display: block;
+    }
+
+    .hamburger {
+        display: block; /* Show the hamburger menu button */
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .container ul li a {
+        font-size: 12px;
+    }
+
+    .login-button {
+        padding: 6px 12px;
+    }
+}
+
+.login-button1 {
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    padding: 8px 0px;
+    top: -6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+    width: 100px;
+    right: 20px;
+    position: relative;
+    text-align: center;
+
+}
+.login-button1 {
+    width: 100px;
+    text-align: center;
+}
+.dropdown-menu1 {
+    position: static;
+    margin: 0;
+    background-color: rgba(187, 156, 198, 0.87);
+}
+.dropdown-menu1 ul li:hover::after {
+    content: none;
+}
+.dropdown-menu1 ul li:hover {
+    background-color: rgba(255, 255, 255, .2);
+}
+.dropdown-menu1 {
+    position: absolute;
+    margin: 8px;
+    top: 50px;
+    left: -10px;
+    background-color: rgba(187, 156, 198, 0.87);
+    display: none;
+    min-width: 150px;
+}
+
+.container ul li:hover .dropdown-menu1 {
+    display: block;
+}
+
+.dropdown-menu1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu1 ul li {
+    padding: 10px;
+}
+
+
+.form{
+    border-width: 2px ;
+    border-style:ridge;
+    border-color: #A46D82;
+    padding: 10px;
+    width: 700px;
+    height: auto;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+    margin-top:200px ;
+}
+.form-img{
+   width: 700px;
+    height: 300px;
+    border-bottom-style: ridge;
+    border-bottom-width: 1px;
+    border-bottom-color: grey;
+
+}
+.forminput{
+    width: 650px;
+    display:flex;
+    flex-direction: column;
+    justify-content: left;
+    text-align: left;
+    height: 30px;
+   margin-left:  20px;
+    margin-right: 20px;
+}
+.form2{
+    margin-top: 55px;
+    display:flex;
+    flex-direction: column;
+    justify-content: left;
+    text-align: left;
+margin-left: 20px;
+    color: #424242;
+    margin-bottom: 5px;
+    font-family:Gadugi;
+    font-size: 17px;
+
+}
+.formpay{
+    position: relative;
+    display:inline;
+    margin-top: 20px;
+margin-left: 70px;
+width: 70px;
+    height:60px;
+}
+.formiRadio{
+    width: 15px;
+    margin-top: 10px;
+    font-family:Gadugi;
+    font-size: 17px;
+    height: 15px;
+    color: #424242;
+}
+.firstnamelap{
+    margin-left: 45px;
+    font-size: 14px;
+    color: #5a5959;
+    margin-top: 20px;
+}
+.nameinput{
+    margin-top: 20px;
+    width: 200px;
+    height: 20px;
+
+}
+.resett{
+    position: relative;
+    align-items: center;
+    justify-content:space-between;
+    padding-right: 60px;
+    background-color: rgba(187, 156, 198, 0.87);
+    padding-left: 60px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 50px;
+    color: #000000;
+    margin-left: 130px;
+    margin-bottom: 50px;
+
+}

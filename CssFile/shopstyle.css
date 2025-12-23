@@ -1,0 +1,799 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color:  rgba(255,255,255, .8);;
+}
+.container {
+    width: 100%;
+    margin: auto;
+    padding: -20px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(187, 156, 198, 0.87);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index:100;
+    font-family: "Cascadia Mono";
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    margin: 0;
+    top: 10px;
+    position: relative;
+    right: -10px;
+}
+
+.container ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container ul li {
+    list-style: none;
+    display: inline-block;
+    position: relative;
+    padding: 15px;
+    top: 5px;
+    margin-right: 15px;
+}
+
+.container ul li a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.container ul > li::after {
+    content: '';
+    height: 3px;
+    width: 0;
+    background: white;
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    transition: width 0.5s;
+}
+
+.container ul > li:not(.login-item):hover::after {
+    width: 100%;
+}
+
+.dropdown-menu ul li::after,
+.dropdown-menu ul li:hover::after {
+    content: none;
+}
+
+.dropdown-menu ul li:hover {
+    background-color: rgba(255, 255, 255, .2);
+}
+
+.dropdown-menu {
+    position: absolute;
+    margin: 8px;
+    top: 50px;
+    left: -10px;
+    background-color: rgba(187, 156, 198, 0.87);
+    display: none;
+    min-width: 150px;
+}
+
+.container ul li:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu ul li {
+    padding: 10px;
+}
+
+.dropdown-menu ul li a {
+    color: white;
+    font-family: "Cascadia Mono";
+    font-size: 12px;
+}
+.butttonDonate{
+    background-color: #A46D82;
+    border: none;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 40px;
+    margin-top: 50px;
+    width: 200px;
+    border-radius: 6px;
+}
+.butttonDonate:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgb(4, 0, 0);
+}
+.login-button {
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    padding: 8px 16px;
+    top: -6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+    width: 100px;
+    right: 20px;
+    position: relative;
+}
+
+/* Styles for the hamburger menu button */
+.hamburger {
+    display: none;
+    font-size: 30px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .container ul {
+        display: none; /* Hide the menu initially */
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .container ul li {
+        display: block;
+        padding: 10px 0;
+        margin: 5px 0;
+        width: 100%;
+        text-align: left;
+    }
+
+    .login-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .dropdown-menu {
+        position: static;
+        margin: 0;
+        background-color: rgba(187, 156, 198, 0.87);
+    }
+
+    .dropdown-menu ul {
+        display: none;
+    }
+
+    .container ul li:hover .dropdown-menu ul {
+        display: block;
+    }
+
+    .hamburger {
+        display: block; /* Show the hamburger menu button */
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .container ul li a {
+        font-size: 12px;
+    }
+
+    .login-button {
+        padding: 6px 12px;
+    }
+}
+.background {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background: url('../imgg/12.jpg') no-repeat top;
+    background-size: cover;
+    margin-bottom:100px;
+}
+
+.background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7); /* Adjust the opacity to control darkness */
+}
+@keyframes moveUpDown {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.h1shop {
+    position: relative;
+    color:#A46D82;
+    z-index: 1;
+    text-align: center;
+    padding-top:350px;
+    font-size: 70px;
+    font-family: "Cooper Black";
+    animation: moveUpDown 3s infinite;
+}
+
+
+
+.backWHy {
+    margin-top: 200px;
+    height:50vh;
+    background-color: #e6e6e6;
+    position: relative;
+    margin-bottom: 100px;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+
+}
+
+.text-content {
+    max-width: 50%;
+}
+
+.backWHy h1 {
+    margin: 0;
+    padding-bottom: 20px;
+    font-size: 36px;
+    color: #050505;
+    margin-left: 50px;
+}
+
+.backWHy p {
+
+    margin: 0;
+    line-height: 1.3;
+    color: #050505;
+    margin-left: 50px;
+   font-family:"Century Schoolbook";
+}
+
+.masked-image {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    padding-left: 50px;
+
+}
+
+.text-content {
+    max-width: 50%;
+    position: relative;
+    animation: slideIn 2s forwards; /* Apply animation */
+    -webkit-animation-iteration-count: inherit;
+
+}
+
+@-webkit-keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.card-shop {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top:50px;
+}
+
+.taketour{
+    padding-left: 540px;
+    padding-top: 70px;
+}
+.partner{
+margin-top: 100px;
+    height: 60vh;
+    background-color: #e6e6e6;
+    position: relative;
+    margin-bottom: 100px;
+    overflow-x: hidden;
+}
+.partner h1{
+   padding-top: 30px;
+    padding-left:500px;
+
+    display: block;
+}
+.partner img{
+    border-radius: 50%;
+    width:150px;
+    height:150px;
+    margin-left:85px;
+    margin-bottom: 10px;
+}
+.underPart{
+    margin-left:105px;
+    display: inline;
+
+}
+.underPart1{
+    margin-left:125px;
+    display: inline;
+
+}
+
+.paraUnderImg{
+    margin-left:65px;
+    display: block;
+
+}
+
+.card {
+    width: 350px;
+    background-color: #e6e6e6;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+}
+
+.card img {
+    width: 300px;
+    height: 300px;
+    padding-left: 25px;
+    margin-top: 30px;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    font-size: 28px;
+    margin-bottom:10px;
+    margin-top: -5px;
+}
+
+.card-content p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.3;
+}
+
+.card-content .button {
+    display: inline-block;
+    padding-right: 50px;
+    background-color: #333;
+    padding-left: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 16px;
+    color: whitesmoke;
+    margin-right: 15px;
+    margin-left: 15px;
+
+}
+
+.See {
+
+    display: inline-block;
+    padding-right: 32px;
+    background-color: #333;
+    padding-left:32px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top:16px;
+    color: whitesmoke;
+    margin-right: 15px;
+    margin-left: 15px;
+}
+
+
+.card-content .button:hover, .See:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgb(4, 0, 0);
+}
+.candl4{
+display: inline-block;
+    margin-left: 80px;
+}
+
+.background-footer {
+    background-color: #e6e6e6;
+    padding: 20px 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    width: 100%;
+
+}
+
+.footer-sections {
+    display: flex;
+    flex-wrap: wrap;
+
+
+}
+
+.connect-footer {
+    list-style-type: none;
+    margin: 15px;
+    padding-top: 10px;
+    flex: 1;
+    min-width: 50px;
+    margin-left:20px;
+
+}
+
+.connect-footer li {
+    padding-top: 10px;
+
+}
+.connect-footer li  a{
+    text-decoration: none;
+    color: black;
+
+}
+.connnect-footer li  a{
+    text-decoration: none;
+    color: black;
+}
+.connect-footer h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: rgb(18, 64, 109);
+    font-family: Playwrite AU NSW;
+
+}
+
+
+.connnect-footer {
+    list-style-type: none;
+    margin: 15px;
+    padding-top: 10px;
+    flex: 1;
+    min-width: 200px;
+    margin-left: 100px;
+
+}
+
+.connnect-footer li {
+    padding-top: 10px;
+}
+
+.connnect-footer h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: rgb(18, 64, 109);
+    font-family: Playwrite AU NSW;
+}
+
+.connect-footer1 {
+    list-style-type: none;
+    margin: 15px;
+    padding-top: 10px;
+    flex: 1;
+    min-width: 200px;
+    margin-left:40px;
+
+}
+
+.connect-footer1 li {
+    padding-top: 10px;
+
+}
+.connect-footer1 li  a{
+    text-decoration: none;
+    color: black;
+
+}
+.connnect-footer1 li  a{
+    text-decoration: none;
+    color: black;
+}
+.connect-footer1 h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: rgb(18, 64, 109);
+    font-family: Playwrite AU NSW;
+}
+.icon-connect {
+    width: 18px;
+    margin-right: 10px;
+}
+
+.gallery {
+    width: 100px;
+    height: auto;
+    margin: 5px;
+    border: 5px solid  rgb(18, 64, 109);;
+    border-radius: 10px;
+}
+
+.footer-icons {
+    margin-top: 20px;
+    width: 8px;
+    height: 8px;
+    display: flex;
+    margin-left: 100px;
+}
+
+.footer-img {
+    width:500px;
+    margin: 0 10px;
+}
+.footer-img img{
+    height: 80px;
+    width: 80px;
+}
+.ffooter-img {
+    width:20px;
+    margin: 0 10px;
+
+}
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+    .footer-sections {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .connect-footer {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .connect-footer h1 {
+        font-size: 20px;
+    }
+
+    .gallery {
+        width: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-sections {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 10px;
+    }
+
+    .connect-footer {
+        width: 100%;
+        text-align: left;
+        margin: 10px 0;
+    }
+
+    .connect-footer h1 {
+        font-size: 18px;
+    }
+
+    .gallery {
+        width: 70px;
+    }
+
+    .footer-img {
+        width: 25px;
+        margin: 0 5px;
+    }
+}
+
+/* New Media Query for full-width images */
+@media (min-width: 769px) {
+    .connect-footer:nth-child(4) {
+        margin-top: 0; /* Remove margin-top for the first item in the second row */
+    }
+}
+.signFooter{
+    height: 40px;
+    width: 260px;
+
+}
+
+.login-button1 {
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    padding: 8px 0px;
+    top: -6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 20px;
+    width: 100px;
+    right: 20px;
+    position: relative;
+    text-align: center;
+
+}
+.login-button1 {
+    width: 100px;
+    text-align: center;
+}
+.dropdown-menu1 {
+    position: static;
+    margin: 0;
+    background-color: rgba(187, 156, 198, 0.87);
+}
+.dropdown-menu1 ul li:hover::after {
+    content: none;
+}
+.dropdown-menu1 ul li:hover {
+    background-color: rgba(255, 255, 255, .2);
+}
+.dropdown-menu1 {
+    position: absolute;
+    margin: 8px;
+    top: 50px;
+    left: -10px;
+    background-color: rgba(187, 156, 198, 0.87);
+    display: none;
+    min-width: 150px;
+}
+
+.container ul li:hover .dropdown-menu1 {
+    display: block;
+}
+
+.dropdown-menu1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu1 ul li {
+    padding: 10px;
+}
+
+.partners-slider {
+    display: flex;
+    overflow-x: auto; /* Horizontal scrolling */
+    scroll-snap-type: x mandatory; /* Snap to each slide */
+
+}
+
+.slide {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Space between partners */
+    scroll-snap-align: start; /* Snap to the start of each slide */
+    width: 100%; /* Each slide takes full width of the container */
+}
+
+.partner-item {
+    text-align: center;
+    width: calc(25% - 20px); /* 4 partners per row, adjust width as needed */
+    flex: 1 0 auto; /* Flex items grow and shrink as needed */
+}
+
+.partner-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+.partner-list {
+    display: flex; /* Ensures items are displayed horizontally */
+    flex-wrap: wrap; /* Allows items to wrap to the next line if there's not enough space */
+    gap: 20px; /* Adds space between partner items */
+}
+
+
+
+.partner-name {
+    margin-top: 10px; /* Adds space between image and partner name */
+    font-size: 18px; /* Adjust font size as needed */
+    margin-left: 85px;
+}
+
+.shop-name {
+    font-style: italic; /* Style for the shop name */
+    color: #666; /* Adjust color as per your design */
+    margin-left: 75px;
+}
+
+.prev-btn,
+.next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #b8d6ea;
+    color: rgb(5, 5, 5);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    z-index: 10; /* Ensure buttons are above the slides */
+}
+
+.prev-btn {
+    left: 10px;
+    border-radius:60%/* Adjust as needed */
+}
+
+.next-btn {
+    right: 10px; /* Adjust as needed */
+    border-radius:60%
+}
+.partners-slider {
+    display: flex;
+    overflow: hidden;
+    overflow-y: hidden;
+}
+
+.partner-slide {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.partner-item {
+    width: 22%; /* Adjust width for each item to fit within the slide */
+    margin: 1%;
+}
+
+.prev-btn,
+.next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.prev-btn {
+    left: 10px;
+}
+
+.next-btn {
+    right: 10px;
+}

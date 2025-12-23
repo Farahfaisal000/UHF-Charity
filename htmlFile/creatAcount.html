@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>United Hope Foundation</title>
+  <link rel="icon" type="image" href="../imgg/sc.png" >
+  <link rel="stylesheet"  href="../CssFile/signupstyle.css">
+</head>
+<body>
+<div class="background">
+  <div class="container">
+    <img src="../imgg/LK.png" class="logo">
+    <button class="hamburger" id="hamburger">&#9776;</button>
+    <ul>
+      <li><a href="index.php">Home</a></li>
+      <li><a href="AboutUs.php">About us</a></li>
+      <li><a href="#">Pages</a>
+        <div class="dropdown-menu">
+          <ul>
+            <li><a href="shop.php">Charity Shop</a></li>
+            <li> <a href="EVENT.php">Event</a></li>
+            <li><a href="volunteer.php">Volunteers</a></li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <a href="donation.php">Donate</a>
+        <div class="dropdown-menu">
+          <ul>
+            <li><a href="donateSchool.php">Education</a></li>
+            <li><a href="#">Health </a></li>
+            <li><a href="#">Environmental </a></li>
+            <li><a href="#">Disaster Relief</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="connectus.php">Connect Us</a></li>
+      <li class="login-item">
+        <div>
+          <button class="login-button" onclick="location.href='login.php'">Log in</button>
+        </div>
+      </li>
+    </ul>
+
+  </div>
+</div>
+
+<div class="wewe">
+  <div class="loginForm">
+    <h1>Create Your Account</h1>
+    <p class="sub-heading"><span>Do have an account ?</span><a href="../htmlFile/Login.html" class="sign-up-link" rel="noopener noreferrer">Sign In</a></p>
+    <form id="create-account-form" method="post" action="creatAcount.php">
+      <div class="form-group form-group--sign-in">
+        <label class="control-label" for="email-address">Your email address or charity username</label>
+        <div class="form-control-wrapper">
+          <input type="text" id="email-address" name="email" placeholder="" class="form-control" value="">
+        </div>
+        <label class="control-label" for="user_name">User Name</label>
+        <div class="form-control-wrapper">
+          <input type="text" id="user_name" name="username" placeholder="" class="form-control" value="">
+        </div>
+        <label class="control-label" for="password">PASSWORD</label>
+        <div class="form-control-wrapper">
+          <div class="input-container">
+            <input type="password" id="password" name="password" placeholder="" class="form-control" value="">
+            <img id="toggle-password" src="../imgg/img_3.png" alt="Icon" class="input-icon">
+          </div>
+        </div>
+        <label class="control-label" for="password1">RE-ENTER PASSWORD</label>
+        <div class="form-control-wrapper">
+          <div class="input-container">
+            <input type="password" id="password1" name="confirm_password" placeholder="" class="form-control" value="">
+            <img id="toggle-password1" src="../imgg/img_3.png" alt="Icon" class="input-icon">
+          </div>
+        </div>
+        <div></div>
+        <button class="btn btn btn--call-to-action btn--large" id="submit-btn" type="submit"><span class="btn__text">Create Your account</span></button>
+        <div class="separator-container">
+          <div class="separator-line"></div>
+          <div class="separator-text">OR</div>
+          <div class="separator-line"></div>
+        </div>
+        <div class="buttons-container"><button type="button" class="btn btn--secondary"><img class="btn--icon--google" src="../imgg/img_1.png" alt="Google">Continue With Google</button></div>
+        <p class="privacy-footer">By signing up or continuing with Google, you agree to UHF's <a href="/en/privacy-policy/">Privacy Policy</a> and <a href="/en/terms-of-use/">Terms of Use</a></p>
+      </div>
+    </form>
+  </div>
+  <div class="rightt">
+    <h1>Make giving easier with a free CanadaHelps Account!</h1>
+    <ul>
+      <li>Access your all your tax receipts in one place, any time</li>
+      <li>Track and manage your giving in one place</li>
+      <li>Save your favourite charities, anonymity preferences, and more</li>
+    </ul>
+  </div>
+</div>
+
+<div class="footer-container"><svg xmlns="http://www.w3.org/2000/svg" class="footer-double-waves footer-double-waves--desktop" aria-hidden="true" viewBox="0 0 1280 288.192"><g id="Group_3073" data-name="Group 3073" transform="translate(-4612 -2570.808)"><g id="Group_3072" data-name="Group 3072" transform="translate(4612 2059)"><path id="wave_10_" data-name="wave (10)" d="M1280,96l-42.667,18.8c-42.667,18.8-128,56.4-213.333,62.626-85.333,6.7-170.667-19.152-256-6.227s-170.667,62.273-256,68.971c-85.333,6.227-170.667-31.372-256-56.4-85.333-25.5-170.667-37.246-213.333-43.944L0,133.6V359.192H1280Z" transform="translate(0 415.808)" fill="#1466a9"></path><g id="Group_3056" data-name="Group 3056" transform="translate(0 -36)"><path id="wave_9_" data-name="wave (9)" d="M1280,108.648l-42.667-9.49c-42.667-9.49-128-28.471-213.333-12.634-85.333,15.6-170.667,66.61-256,72.719-85.333,6.347-170.667-31.615-256-31.615S341.333,165.59,256,184.571,85.333,203.552,42.667,203.552H0v18.981H1280Z" transform="translate(0 576.468)" fill="#0d4878"></path><g id="Group_3055" data-name="Group 3055"><rect id="Rectangle_1617" data-name="Rectangle 1617" width="1280" height="38" transform="translate(0 798)" fill="#0d4878"></rect></g></g></g></g></svg></div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+
+    // Toggle password visibility
+    var togglePasswordIcon = document.getElementById("toggle-password");
+    togglePasswordIcon.addEventListener("click", function() {
+      var passwordField = document.getElementById("password");
+      var currentSrc = togglePasswordIcon.getAttribute("src");
+      var newSrc = (currentSrc === "../imgg/img_3.png") ? "../imgg/img_2.png" : "../imgg/img_3.png";
+      togglePasswordIcon.setAttribute("src", newSrc);
+      passwordField.type = (newSrc === "../imgg/img_2.png") ? "text" : "password";
+    });
+
+    var togglePasswordIcon1 = document.getElementById("toggle-password1");
+    togglePasswordIcon1.addEventListener("click", function() {
+      var passwordField1 = document.getElementById("password1");
+      var currentSrc = togglePasswordIcon1.getAttribute("src");
+      var newSrc = (currentSrc === "../imgg/img_3.png") ? "../imgg/img_2.png" : "../imgg/img_3.png";
+      togglePasswordIcon1.setAttribute("src", newSrc);
+      passwordField1.type = (newSrc === "../imgg/img_2.png") ? "text" : "password";
+    });
+
+    // Form submission
+    document.getElementById("submit-btn").addEventListener("click", function(event) {
+      event.preventDefault();
+
+      var email = document.getElementById("email-address").value;
+      var username = document.getElementById("user_name").value;
+      var password = document.getElementById("password").value;
+      var confirmPassword = document.getElementById("password1").value;
+
+      if (!email || !username || !password || !confirmPassword) {
+        alert("Please fill in all fields!");
+        return;
+      }
+
+      if (password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return;
+      }
+
+      fetch('creatAcount.php', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded',
+        },
+        body: `email=${encodeURIComponent(email)}&username=${encodeURIComponent(username)}&password=${encodeURIComponent(password)}`
+      })
+              .then(response => response.text())
+              .then(data => {
+                alert(data);
+                window.location.href = 'creatAcount.html'; // Redirect to login page after successful registration
+              })
+              .catch(error => {
+                console.error('Error:', error);
+              });
+    });
+  });
+</script>
+<script>
+  document.getElementById("hamburger").addEventListener("click", function() {
+    var menu = document.querySelector(".container ul");
+    if (menu.style.display === "block") {
+      menu.style.display = "none";
+    } else {
+      menu.style.display = "block";
+    }
+  });
+</script>
+
+<script src="login.js"></script>
+</body>
+</html>

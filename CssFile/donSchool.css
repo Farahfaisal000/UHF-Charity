@@ -1,0 +1,148 @@
+body{
+    background-color: #fffffe;
+}
+.backSchool{
+margin-top: 80px;
+   height: 600px;
+}
+.img11{
+    width: 100%;
+}
+.gradient-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, .1));
+    pointer-events: none;
+}
+
+.img2{
+    width: 1520px;
+
+}
+.img3{
+    width:1520px;
+
+}
+.slideshow{
+    width: 100%;
+    height: 700px;
+    overflow: hidden;
+}
+.middle{
+    position: relative;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.navigation{
+    position: absolute;
+    bottom:20px;
+    left: 50%;
+    transform: translateX(-50%);
+display: flex;
+}
+.bar{
+    width: 50px;
+    height: 10px;
+    border: 2px solid #fff;
+    margin: 6px;
+    cursor: pointer;
+    transition:0.4s;
+}
+.bar:hover{
+    background: white;
+}
+
+input[name="r"]{
+    position: absolute;
+    visibility: hidden;
+}
+.slides{
+    width: 300%;
+    display: flex;
+}
+.slide {
+    flex: 1; /* Each slide takes up equal space */
+    overflow: hidden; /* Ensure images don't overflow */
+    margin-top: 0;
+}
+
+#r1:checked ~ .s1 {
+    margin-left: 0;
+}
+#r2:checked ~ .s1 {
+    margin-left: -50%;
+}
+#r3:checked ~ .s1 {
+    margin-left: -200%;
+}
+.text-overlay {
+    width: 600px;
+    position: absolute;
+    bottom:230px;
+    left: 50px;
+    color: #f6edf3;
+    font-size: 20px;
+    padding:20px;
+    border-radius: 5px;
+    z-index: 2;
+}
+.forEd{
+    color:#A46D82;
+}
+.part{
+    margin-top: 180px;
+    position: relative;
+    z-index: 2;
+    color: rgba(187, 156, 198, 0.87);
+    text-align: center;
+}
+
+.yourhelp{
+    border-width: 2px ;
+    border-style: solid;
+    border-color:rgba(187, 156, 198, 0.87);
+    padding: 10px;
+    width: 950px;
+    height: 200px;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+    margin-top:30px ;
+    margin-left: 280px;
+    margin-bottom:140px;
+
+
+}
+.h2donate{
+    margin-left: 17px;
+    color: rgba(187, 156, 198, 0.87);
+}
+.list{
+    padding-bottom: 5px;
+
+}
+.list::marker{
+    color: rgba(187, 156, 198, 0.87);
+}
+.donatbutcCard{
+    background-color: #A46D82;
+    border: 2px solid #000;
+    color: #000;
+    font-size: small;
+    text-decoration: none !important;
+    position: relative;
+    font-family: "Cascadia Mono";
+    text-transform: uppercase;
+    margin-left: 75px;
+    padding: 10px 60px ;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 10px;
+}
+.donatbutcCard:hover {
+    background-color: #e4deab;
+}
